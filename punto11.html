@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP3 punto 11</title>
+    <script src="script11.js" defer></script>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; }
+        #contenedor {
+            margin-top: 30px;
+            border: 2px dashed #ccc;
+            padding: 20px;
+            min-height: 100px;
+        }
+        button {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover { background-color: #c82333; }
+    </style>
+</head>
+<body>
+    <h1>Creación de Elementos con JavaScript</h1>
+    <button onclick="creaDiv()">Crear</button>
+    <div id="contenedor">
+        <p>(El nuevo div aparecerá aquí dentro)</p>
+    </div>
+</body>
+</html>
